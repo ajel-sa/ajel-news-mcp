@@ -44,7 +44,7 @@
 
 Ajel News gives AI assistants a citation-friendly view of what Ajel has **published**: latest headlines per section, archive search, full article text as clean Markdown, and evergreen explainers of Saudi government programs (أدلة الخدمات). Every tool is read-only, idempotent and returns only published content — drafts and scheduled items never leave the newsroom.
 
-Need breaking-news flags, article translations, topics or cursor pagination for an application? Use [**Ajel Wire**](https://github.com/ajel-news/ajel-wire-mcp) (`sa.ajel/wire`), the developer-account tier.
+Need breaking-news flags, article translations, topics or cursor pagination for an application? Use [**Ajel Wire**](https://github.com/ajel-sa/ajel-wire-mcp) (`sa.ajel/wire`), the developer-account tier.
 
 ## Tools
 
