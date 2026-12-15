@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "sa.ajel/news",
+  "title": "Ajel News",
+  "description": "Search breaking Saudi and global news, archives, and service guides in 10 languages.",
+  "version": "1.0.1",
+  "websiteUrl": "https://ajel.sa/ai",
+  "repository": {
+    "url": "https://github.com/ajel-news/ajel-news-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://ajel.sa/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://ajel.sa/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ajel.sa/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "documentationUrl": "https://ajel.sa/api/agents/docs",
+      "openapiUrl": "https://ajel.sa/api/agents/openapi.json",
+      "serverCardUrl": "https://ajel.sa/.well-known/mcp/server-card.json",
+      "authentication": "none (optional OAuth 2.0 news:read for higher rate limits)"
+    }
+  }
+}
