@@ -31,6 +31,7 @@
 
 ## Contents
 
+- [Available on](#available-on)
 - [What it does](#what-it-does)
 - [Tools](#tools)
 - [Connect](#connect) — [GitHub Copilot](#github-copilot-vs-code) · [Claude Code](#claude-code) · [Cursor](#cursor) · [Codex](#openai-codex)
@@ -39,6 +40,16 @@
 - [Usage policy and content rights](#usage-policy-and-content-rights)
 - [Docs and support](#docs-and-support)
 - [بالعربية](#بالعربية)
+
+## Available on
+
+| Platform | Listing |
+|---|---|
+| ChatGPT (OpenAI) | [Ajel Wire in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b18b70bdee88191b2955fed900d914e) |
+| Claude (Anthropic) | [Ajel Wire in the Claude Directory](https://claude.ai/directory/ajel-wire) |
+| Cursor | [Ajel in the Cursor Marketplace](https://cursor.com/marketplace/cursor/ajel) |
+| Grok Bot (xAI) | [Ajel for Grok Bot](https://x.ai/bot/plugin/96811758) |
+| Official MCP Registry | [`sa.ajel/news`](https://registry.modelcontextprotocol.io/v0/servers?search=sa.ajel/news) · [`sa.ajel/wire`](https://registry.modelcontextprotocol.io/v0/servers?search=sa.ajel/wire) |
 
 ## What it does
 
