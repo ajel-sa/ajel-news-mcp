@@ -15,6 +15,11 @@
   <img alt="Read only" src="https://img.shields.io/badge/tools-read--only-2ECC71">
 </p>
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=Ajel%20News&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.ajel.sa%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+[Privacy policy](https://ajel.sa/privacy-policy)
+
+
 > [!NOTE]
 > This repository holds the **public documentation and registry manifest** of a hosted server. The server itself is operated by Ajel at `https://mcp.ajel.sa/mcp`; its source code is not published here.
 
